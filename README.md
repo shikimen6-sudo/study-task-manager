@@ -58,4 +58,4 @@ https://shikimen6-sudo.github.io/study-task-manager/
 
 ## 8. アプリ画面
 
-![学習タスク管理アプリ](images/screenshot.png)
+[学習タスク管理アプリ](images/screenshot.png)
