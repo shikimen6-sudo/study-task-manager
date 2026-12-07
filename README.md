@@ -55,3 +55,7 @@ Firebaseを利用したデータベース連携を学ぶことを
 ## 7. 公開URL
 
 https://shikimen6-sudo.github.io/study-task-manager/
+
+## 8. アプリ画面
+
+![学習タスク管理アプリ](images/screenshot.png)
