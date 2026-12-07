@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学習タスク管理</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- ヘッダー -->
+        <header class="header">
+            <div class="logo">ST</div>
+            <div>
+                <h1>学習タスク管理</h1>
+                <p>Study Task Manager</p>
+            </div>
+        </header>
+
+        <!-- 件数表示 -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <p>全タスク</p>
+                <span id="total-count">3</span>
+            </div>
+
+            <div class="summary-card">
+                <p>完了</p>
+                <span id="completed-count">1</span>
+            </div>
+
+            <div class="summary-card">
+                <p>未完了</p>
+                <span id="incomplete-count">2</span>
+            </div>
+
+        </section>
+
+        <!-- タスク追加 -->
+        <section class="add-section">
+            <h2>新しいタスクを追加</h2>
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="例：Javaの基礎を学習する"
+                    required
+                >
+
+                <button type="submit" class="add-button">
+                    ＋ 追加
+                </button>
+            </form>
+        </section>
+
+        <!-- タスク一覧 -->
+        <section class="task-section">
+            <h2>学習タスク一覧</h2>
+
+            <ul id="task-list">
+            </ul>
+        </section>
+
+        <!-- フッター -->
+        <footer class="footer">
+            <p>Study Task Manager</p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
