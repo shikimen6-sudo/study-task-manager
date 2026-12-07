@@ -54,4 +54,4 @@ Firebaseを利用したデータベース連携を学ぶことを
 
 ## 7. 公開URL
 
-後ほどGitHub Pagesの公開URLを記載します。
+https://shikimen6-sudo.github.io/study-task-manager/
